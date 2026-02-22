@@ -1,0 +1,17 @@
+{
+  "name": "event-feedback-hub",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "graphql-yoga": "^5.18.0",
+    "uuid": "^13.0.0"
+  }
+}
